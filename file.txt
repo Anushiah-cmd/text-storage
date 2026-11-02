@@ -1,351 +1,740 @@
-EXPERIMENT 01
-Newsletter Subscription and Brand Analysis
-Lab manual reference: pages 1-5
-AIM
-To subscribe to a weekly or quarterly newsletter and analyze how its content and structure help in
-building brand awareness and attracting potential customers.
-PROBLEM DESCRIPTION
-A newsletter is a marketing tool used by companies to share information, updates, offers and promotions.
-It helps maintain communication with existing customers and attract new customers. In this study, we
-analyze a travel newsletter and examine how its content and design support company branding.
-DIGITAL MARKETING STRATEGY
-Case study: Where Baltimore travel magazine. This seasonal travel magazine provides recommendations
-about tourist attractions, shopping, dining, entertainment and local transportation.
-1. Content analysis
-• Recommendations: Popular places for first-time visitors, couples and luxury travelers.
-• Shopping: Department stores, shopping areas and local boutiques.
-• Museums and attractions: Historical buildings, museums and cultural centres.
-• Dining: Restaurants and local food recommendations.
-• Entertainment: Theatres, music, events and seasonal activities.
-• Navigation: Maps, local guidance and transportation information.
-2. Structural analysis
-• Attractive headings, images and a clear table of contents.
-• Sections arranged by category for easy reading.
-• Addresses, contact details and maps for planning visits.
-• Social media links to encourage further engagement.
-3. Brand awareness and customer segments
-• Useful, regular content increases recognition and trust.
-• Pictures and a consistent layout make the brand memorable.
-• Readers include tourists, families, couples, shoppers and food lovers.
-PROCEDURE
-1. Open a newsletter website or a digital magazine page.
-2. Select a weekly or quarterly newsletter and subscribe if available.
-3. Read the newsletter and identify its main content categories.
-4. Observe its headings, images, links, contact details and page structure.
-5. Identify likely customer segments for each category.
-6. Describe how the newsletter improves engagement and brand recognition.
-7. Record the analysis and prepare the lab report.
+# EXPERIMENT 01
+# Newsletter Subscription and Brand Analysis
 
-Observation: Organized sections, appealing pictures and useful recommendations make the newsletter relevant
-to different audiences.
-RESULT
-Thus, the content and structure of a travel newsletter were analyzed to understand how newsletters
-build brand awareness and attract potential customers.
+**AIM**
 
-VIVA QUESTIONS AND ANSWERS
-1. What is a newsletter? A newsletter is an email or publication that shares information and updates with
-subscribers.
-2. What is brand awareness? It means how easily people recognize and remember a company.
-3. What is customer segmentation? It means dividing customers into groups based on their needs or interests.
-4. What is email marketing? It is promoting products or services and maintaining customer relationships through
-emails.
+To subscribe to a weekly or quarterly newsletter and analyze how its content, design, structure and information help in building brand awareness and attracting potential customers. The experiment also aims to understand how newsletters maintain communication with existing customers and create interest among new customers through regular updates and useful information.
 
-EXPERIMENT 02
-Social Media Political Advertising: Impacts and Ethics
-Lab manual reference: manual analysis format: pages 11-13 (Dove shampoo example adapted to political advertising)
-AIM
-To discuss the positive and negative impacts and ethical implications of using popular social media
-applications for political advertising.
-PROBLEM DESCRIPTION
-Platforms such as Facebook, Instagram, YouTube and X can share political messages, election information
-and public issue campaigns. Political advertising may increase public awareness, but misleading
-information, manipulation and privacy risks can also arise.
-DIGITAL MARKETING STRATEGY
-1. Positive impacts
-• Wide audience reach: Political information can reach many people quickly.
-• Public awareness: Citizens can learn about elections, policies and public issues.
-• Cost-effective communication: Online messages may cost less than traditional media.
-• Public engagement: People can comment, share and discuss issues.
-• Fast communication: Announcements can be communicated immediately.
-2. Negative impacts
-• Fake news: False claims can spread quickly.
-• Misinformation: Edited videos or misleading posts can confuse people.
-• Data privacy issues: Personal data may be misused or handled without permission.
-• Social conflict: Harmful posts can increase division and hostility.
-• Manipulation: Misleading advertisements can distort public understanding.
-3. Ethical implications
-• Transparency: Clearly identify the advertiser and sponsor.
-• Honesty: Avoid false information and misleading claims.
-• Privacy: Respect consent and protect personal information.
-• Fairness: Do not promote hatred or discrimination.
-• Accountability: Follow applicable election rules and platform policies.
-PROCEDURE
-1. Select popular social media platforms used for public information.
-2. Observe publicly available political advertisements or awareness campaigns.
-3. Identify the intended message and target audience.
-4. List benefits such as reach and public participation.
-5. Identify drawbacks such as fake news, manipulation and privacy risks.
-6. Evaluate transparency, accuracy, fairness and accountability.
-7. Compare the findings and prepare the report.
+**PROBLEM DESCRIPTION**
 
-Observation: Social media supports broad political communication but requires truthfulness, transparency and
-responsible data practices.
-RESULT
-Thus, the positive impacts, negative impacts and ethical implications of political advertising on social
-media were studied and analyzed.
+A newsletter is an important digital marketing tool used by companies and organizations to communicate with their customers. It is usually sent through email or published as a digital magazine. Newsletters contain useful information, company updates, product details, special offers, promotions and announcements.
 
-VIVA QUESTIONS AND ANSWERS
-1. What is political advertising? It is the promotion of political messages, policies, candidates or campaigns using
-media.
-2. Name two social media platforms. Instagram and Facebook.
-3. What is misinformation? It is false or incorrect information shared with others.
-4. What is ethical advertising? It means communicating honestly, fairly and responsibly.
+In today's digital world, businesses need to maintain regular communication with their customers. Customers may forget a company or its products if they do not receive regular updates. A newsletter helps solve this problem by providing interesting and useful content at regular intervals.
 
-EXPERIMENT 03
-Case Study: Insurance Lead Generation and Conversion
-AIM
-To study how an insurance company generates, manages and converts potential leads into customers
-using digital marketing strategies.
-PROBLEM DESCRIPTION
-Insurance companies need interested customers for their services. A lead is a person who shows interest
-in a product or service. The challenge is to identify suitable leads, manage enquiries, build trust and
-convert interested people into policyholders.
-DIGITAL MARKETING STRATEGY
-Case study: Life insurance company. The manual discusses company-provided leads, third-party lead
-providers, LinkedIn and professional networking.
-1. Lead generation
-• Company leads: Potential customer contacts supplied by the company.
-• Third-party leads: Contacts obtained through authorized lead providers.
-• LinkedIn marketing: Share expertise and connect with professionals.
-• Social media content: Publish useful information about policy benefits.
-• Referrals: Ask satisfied customers for voluntary recommendations.
-2. Lead management
-• Collect details with permission and record customer requirements.
-• Classify leads by interest and needs; store information in CRM software.
-• Follow up respectfully and explain appropriate policy options.
-3. Lead conversion and customer relationships
-• Understand customer needs and answer questions.
-• Provide suitable plans and help with the policy application process.
-• Support customers after purchase and maintain meaningful contact.
-PROCEDURE
-1. Select a life insurance company as a case study.
-2. Identify its online and offline lead generation sources.
-3. Study the role of LinkedIn, referrals and professional networking.
-4. Observe the methods used to record and prioritize customer enquiries.
-5. Explain follow-up, policy discussions and conversion steps.
-6. Identify how CRM improves customer relationships.
-7. Prepare the case study analysis.
+Newsletters are also useful for attracting new customers. When people receive valuable information, they may become interested in the company and its services. A well-designed newsletter creates a positive impression and develops trust among readers.
 
-SAMPLE OUTPUT
+In this experiment, a travel newsletter is selected for analysis. Its content, design, categories, images and links are studied to understand how it attracts different types of readers and promotes a travel brand.
 
-Example Activity
-1. Lead generation
-2. Lead management
-Website enquiry, LinkedIn or referral
-Record contact and identify insurance requirement
-3. Follow-up
-Explain policy details and answer questions
-4. Conversion
-Complete application and policy purchase
-5. Retention
-Provide support and maintain the relationship
+**DIGITAL MARKETING STRATEGY**
 
-RESULT
-Thus, the process of generating, managing and converting leads into customers in a life insurance
-company was studied successfully.
+**Case Study: Where Baltimore Travel Magazine**
 
-VIVA QUESTIONS AND ANSWERS
-1. What is a lead? A potential customer who shows interest in a product or service.
-2. What is lead generation? The process of attracting and identifying potential customers.
-3. What is lead conversion? Turning an interested lead into a paying customer.
-4. What is CRM? Customer Relationship Management, a method or system for managing customer data and
-interactions.
+Where Baltimore is a seasonal travel magazine that provides useful information and recommendations about visiting Baltimore. It helps tourists and local people discover different places, shopping areas, restaurants, entertainment centres and cultural attractions.
 
-EXPERIMENT 04
-Keyword Research for a Skincare or Dermatology Clinic
-AIM
-To perform keyword research for a skincare hospital or dermatology clinic website using Google
-Keyword Planner and analyze keywords based on search volume, competition and relevance.
-PROBLEM DESCRIPTION
-A dermatology clinic wants patients to find its website when searching for skin care services. Good
-keyword research helps the clinic understand patient searches, improve content and plan online
-advertisements.
-DIGITAL MARKETING STRATEGY
-Tool: Google Keyword Planner in Google Ads.
-• Keyword research: Find phrases such as "dermatology clinic", "acne treatment" and "skin specialist near
-me".
-• Search volume: Check average monthly searches for each keyword.
-• Competition: Compare low, medium and high advertiser competition.
-• Relevance: Prefer keywords that match the clinic's actual services.
-• Long-tail keywords: Consider specific phrases like "best dermatologist for acne treatment in Nagercoil".
-• Implementation: Use suitable keywords in service descriptions, website headings and ad campaigns.
-Important: Google Keyword Planner competition is for advertisements. It is not a direct measurement of organic SEO
-keyword difficulty.
-PROCEDURE
-1. Visit ads.google.com and sign in to Google Ads.
-2. Open Tools / Planning / Keyword Planner (menu position may differ).
-3. Choose "Discover new keywords".
-4. Enter "skin treatment", "dermatology clinic" and similar terms.
-5. Set the desired location and language.
-6. Click "Get results" and inspect keyword ideas.
-7. Review average monthly searches and advertiser competition.
-8. Apply filters, select relevant keywords and record the results.
-9. Use the selected keywords in website content and marketing campaigns.
+**1. Content Analysis**
 
-RESULT
-Thus, the process of keyword research for a skincare website using Google Keyword Planner was studied
-to identify relevant keywords based on search volume and competition.
+Content analysis is the process of studying the information provided in a newsletter. The Where Baltimore travel magazine contains different categories of information that are useful for visitors.
 
-VIVA QUESTIONS AND ANSWERS
-1. What is a keyword? A word or phrase entered by a user into a search engine.
-2. What is Google Keyword Planner? A Google Ads tool for finding keywords and viewing estimated search
-demand and ad competition.
-3. What is search volume? How often people search for a keyword during a period.
-4. What is SEO? Search Engine Optimization, which helps a website appear in relevant unpaid search results.
+- **Recommendations:** The magazine provides recommendations about popular tourist destinations and places to visit. It includes suggestions for first-time visitors, couples, families and luxury travellers. These recommendations help readers select suitable places according to their interests and requirements.
+- **Shopping:** It provides information about department stores, shopping areas, local boutiques and popular shopping destinations. Visitors can discover different places to purchase clothes, accessories, gifts and other products.
+- **Museums and Attractions:** The newsletter introduces historical buildings, museums, cultural centres and famous attractions. This information helps tourists understand the history and culture of the destination.
+- **Dining:** It includes restaurant suggestions and local food recommendations. Readers can learn about different dining places, food varieties and restaurants available in the area.
+- **Entertainment:** The magazine provides details about theatres, music programmes, public events and seasonal activities. This helps visitors plan their entertainment activities during their trip.
+- **Navigation:** Maps, directions, local guidance and transportation information help visitors travel easily from one place to another. This makes the magazine more useful for tourists.
 
-EXPERIMENT 05
-Google Search Indexing and URL Submission
-AIM
-To demonstrate how Google Search Console can be used to submit website URLs for indexing and
-explain how Google discovers web pages.
-PROBLEM DESCRIPTION
-New websites and blog posts may not appear immediately in Google Search. Google must first discover
-and crawl a page before deciding whether to add it to its search index. Google Search Console lets site
-owners inspect URLs and request indexing when eligible.
-DIGITAL MARKETING STRATEGY
-Tools: Blogger, Google Search Console; the manual also includes a Google Cloud / Indexing API
-workflow.
-• Website creation: Publish a helpful blog post.
-• Discovery: Google finds pages through links, sitemaps and other methods.
-• Crawling: Googlebot requests and reads the page.
-• Indexing: Google decides whether to store the page in its search index.
-• Inspection: Use Search Console to check if a URL is indexed.
-• Visibility: An indexed page may appear for relevant searches; indexing does not guarantee ranking.
-PROCEDURE
-1. Open blogger.com and sign in with a Google account.
-2. Create a blog and choose its title and URL.
-3. Create a new post with a title and useful content.
-4. Publish the post and copy its full URL.
-5. Open search.google.com/search-console.
-6. Add the website property and complete ownership verification.
-7. Paste the published post URL into "URL Inspection".
-8. View the current status of the URL.
-9. If the page is eligible and not indexed, select "Request Indexing".
-10. Check the status again later and record the result.
-SAMPLE OUTPUT
-URL Inspection Status
-Meaning / Next Action
-URL is not on Google
-The page is not indexed; use Request Indexing if eligible.
-Indexing requested
-Google received the request; indexing is not guaranteed.
-Exam-ready notes  •  Based on the provided lab manual
-Page 10
-DIGITAL MARKETING  |  SIX LAB EXPERIMENTS
-URL Inspection Status
-Meaning / Next Action
-URL is on Google
-The page is included in Google's index.
-Example URL: https://example.blogspot.com/my-post
-Technical note: The manual demonstrates the Google Web Search Indexing API using Google Cloud and a service account.
-That API is intended only for supported JobPosting and livestream BroadcastEvent pages, not ordinary Blogger posts. For a
-normal blog page, use the Search Console URL Inspection method above.
+**2. Structural Analysis**
 
-RESULT
-Thus, website URL submission and the process of discovering, crawling and indexing pages through
-Google Search Console were studied.
+Structural analysis means studying how the information is arranged and presented in a newsletter. A good newsletter should have an attractive design and an organized structure so that readers can easily understand the information.
 
-VIVA QUESTIONS AND ANSWERS
-1. What is indexing? Indexing is the process of storing and organizing information about a web page in a search
-index.
-2. What is crawling? It is the process where search engine bots discover and read web pages.
-3. What is Google Search Console? A free tool for website owners to monitor search performance and indexing
-status.
-4. What is a sitemap? A file that lists important URLs to help search engines discover pages.
+The Where Baltimore magazine uses attractive headings, images and a clear table of contents. Different topics are arranged into separate sections, making it easy for readers to find the information they need.
 
-EXPERIMENT 06
-Predictive Analytics in Marketing Automation Using
-Excel
-Lab manual reference: pages 42-48
-AIM
-To discuss how predictive analytics influences marketing automation by predicting customer behavior,
-personalizing campaigns and improving conversion rates using Microsoft Excel.
-PROBLEM DESCRIPTION
-Companies collect data about website visits, email interactions and purchases. Predictive analytics uses
-historical data and statistical or machine learning methods to estimate future customer behavior. Data
-analysis can help marketers focus on relevant leads and improve their campaigns.
-DIGITAL MARKETING STRATEGY
-Tool: Microsoft Excel (or spreadsheet software).
-• Customer behavior analysis: Study earlier visits, clicks and purchases.
-• Customer segmentation: Divide customers into high-, medium- and low-interest groups.
-• Personalization: Send messages or offers related to customer interests.
-• Marketing automation: Automate welcome emails, recommendations and follow-ups.
-• Conversion optimization: Concentrate on interested leads and measure campaign results.
-Useful Excel functions
-Formula
-Purpose
-=SUM(B2:B10)
-=AVERAGE(B2:B10)
-Total of numeric values
-Average of numeric values
-=MAX(B2:B10)
-Highest value
-=MIN(B2:B10)
-Lowest value
-=COUNT(B2:B10)
-=IF(B2>10,"High","Low")
-Number of numeric cells
-Classifies a value based on a condition
-PROCEDURE
-1. Open Microsoft Excel and create a worksheet.
-2. Enter customer names, website visits, email clicks and earlier purchases.
-3. Use a formula to calculate an illustrative engagement score.
-4. Classify customers into interest groups using IF.
-5. Create a pivot table to summarize the groups.
-Exam-ready notes  •  Based on the provided lab manual
-Page 12
-DIGITAL MARKETING  |  SIX LAB EXPERIMENTS
-6. Draw a chart to compare customer engagement.
-7. Recommend different marketing actions for the groups.
-8. Explain how a genuine predictive model would learn from historical outcomes.
-SAMPLE OUTPUT
-Customer
-Visits
-Clicks
-Purchases
-Arun
-5
-3
-Score
-1
-Interest
-24
-Priya
-3
-2
-High
-0
-Rahul
-1
-Score formula (E2): =B2*2+C2*3+D2*5
-0
-0
-Interest classification (F2): =IF(E2>=20,"High",IF(E2>=10,"Medium","Low"))
-12
-2
-Medium
-Low
-Sample marketing action: Arun - personal follow-up; Priya - product education; Rahul - occasional introductory
-content.
-Interpretation: This numerical example is a simple rule-based engagement score, not a trained predictive model. True
-predictive analytics estimates future outcomes using models fitted to historical data.
+The use of photographs makes the magazine visually attractive and encourages people to explore different destinations. Headings and subheadings help readers understand the main purpose of each section.
 
-RESULT
-Thus, the role of predictive analytics in marketing automation was studied through Excel-based customer
-data analysis, scoring and visualization.
+The magazine also provides addresses, contact details and maps that help visitors plan their trips. Social media links allow readers to connect with the brand and receive additional updates.
 
-VIVA QUESTIONS AND ANSWERS
-1. What is predictive analytics? It uses past data and models to estimate future outcomes.
-2. What is marketing automation? Software-supported automation of repetitive marketing activities.
-3. What is conversion rate? The percentage of visitors or leads who complete a desired action.
-4. What is a pivot table? An Excel tool used to summarize and analyze data
+A proper structure improves the reading experience and makes the newsletter more effective as a digital marketing tool.
+
+**3. Brand Awareness and Customer Segments**
+
+Brand awareness refers to how easily customers recognize and remember a particular company or brand. Newsletters help improve brand awareness by regularly sharing useful and interesting information with readers.
+
+Regular publication helps customers remember the brand. Attractive pictures, consistent colours, logos and layouts create a recognizable identity. When readers repeatedly see the brand name, they become more familiar with it.
+
+The newsletter also targets different customer segments. Tourists are interested in sightseeing and transportation information. Families may prefer family-friendly attractions and entertainment. Couples may look for romantic destinations and restaurants. Shopping lovers may be interested in shopping areas and local boutiques. Food lovers may search for restaurant recommendations and local dishes.
+
+By providing information for different customer groups, the newsletter attracts a wider audience and increases customer engagement.
+
+**PROCEDURE**
+
+1. First, open a newsletter website or a digital magazine page using a web browser.
+2. Select a suitable weekly or quarterly newsletter related to travel, business or another subject.
+3. If a subscription option is available, enter the required email address and subscribe to the newsletter.
+4. Open the newsletter and carefully read the information provided in each section.
+5. Identify the main content categories such as recommendations, shopping, museums, dining, entertainment and navigation.
+6. Observe the headings, subheadings, images, colours, links and overall page structure used in the newsletter.
+7. Check whether the newsletter provides contact details, addresses, maps and social media links.
+8. Identify the different customer segments who may be interested in the information.
+9. Analyze how the newsletter attracts readers through useful content and attractive presentation.
+10. Study how regular communication helps improve brand recognition, customer engagement and customer relationships.
+11. Finally, record the observations and prepare the experiment report.
+
+**Observation:**
+
+The newsletter contains organized sections, attractive pictures and useful recommendations. Different categories of information make it relevant to tourists, families, couples, shoppers and food lovers. The clear layout helps readers find information easily. Regular updates and consistent branding help improve brand recognition and maintain customer interest.
+
+**RESULT**
+
+Thus, the content and structure of a travel newsletter were analyzed successfully to understand how newsletters communicate with customers, improve brand awareness, attract potential customers and maintain customer relationships through regular information and attractive presentation.
+
+**VIVA QUESTIONS AND ANSWERS**
+
+1. **What is a newsletter?**  
+   A newsletter is an email or digital publication that shares information, news, updates and offers with subscribers.
+
+2. **What is brand awareness?**  
+   Brand awareness refers to how easily people recognize and remember a particular company or brand.
+
+3. **What is customer segmentation?**  
+   Customer segmentation is the process of dividing customers into different groups based on their needs, interests and characteristics.
+
+4. **What is email marketing?**  
+   Email marketing is a digital marketing method used to promote products and services and maintain customer relationships through emails.
+
+---
+
+# EXPERIMENT 02
+# Social Media Political Advertising: Impacts and Ethics
+
+**AIM**
+
+To discuss the positive and negative impacts and ethical implications of using popular social media applications such as Facebook, Instagram, YouTube and X for political advertising. The experiment also aims to understand how social media platforms help political organizations communicate with the public and how responsible advertising can improve public awareness.
+
+**PROBLEM DESCRIPTION**
+
+Social media has become an important communication platform in modern society. Millions of people use applications such as Facebook, Instagram, YouTube and X to receive news, share information and discuss different public issues.
+
+Political advertising refers to the use of advertisements and promotional messages to communicate political ideas, policies, candidates and election-related information to the public. Political parties and organizations use social media to reach a large number of people within a short period.
+
+Traditional advertising methods such as newspapers, television and posters may require more time and money to reach a large audience. Social media provides an additional method of communication because information can be shared quickly and people can interact with the content.
+
+However, political advertising on social media also creates certain problems. False information, misleading advertisements, edited videos and misuse of personal data can influence people's opinions. Some advertisements may create confusion or increase disagreements among different groups.
+
+Therefore, it is important to study both the advantages and disadvantages of political advertising and understand the ethical responsibilities involved in sharing political information.
+
+**DIGITAL MARKETING STRATEGY**
+
+**1. Positive Impacts**
+
+Social media political advertising provides several advantages for political organizations and the public.
+
+- **Wide Audience Reach:** Social media platforms allow political messages to reach a large number of people across different locations. A single advertisement can be shared with thousands or millions of users. This helps political organizations communicate with people from different age groups and backgrounds.
+- **Public Awareness:** Political advertisements help people learn about elections, government policies, public issues and social development programmes. They provide information that may encourage citizens to understand important matters affecting society.
+- **Cost-Effective Communication:** Advertising through social media can be less expensive than some traditional advertising methods. Organizations can publish posts, images and videos to communicate their messages without depending completely on television or newspaper advertisements.
+- **Public Engagement:** Social media allows users to like, comment, share and discuss political advertisements. This creates opportunities for people to express their opinions and participate in public discussions.
+- **Fast Communication:** Political announcements and campaign information can be shared immediately through social media. This is useful when organizations need to communicate important updates quickly.
+
+**2. Negative Impacts**
+
+Although social media provides many benefits, political advertising can also create negative effects when it is not used responsibly.
+
+- **Fake News:** False information can spread quickly through social media. Some users may share incorrect political news without checking whether the information is true. This can create confusion among the public.
+- **Misinformation:** Edited videos, misleading images and incomplete information may give people an incorrect understanding of political events. Users may believe such content without checking the original source.
+- **Data Privacy Issues:** Social media platforms collect different types of user information. If personal information is used without proper permission or protection, it may create privacy problems.
+- **Social Conflict:** Harmful advertisements and negative political messages can increase disagreements between different communities and groups. This may create unnecessary tension among people.
+- **Manipulation:** Some advertisements may use emotional messages, misleading claims or selective information to influence public opinions. This can prevent people from making decisions based on accurate information.
+
+**3. Ethical Implications**
+
+Ethics refers to the principles of right and wrong behaviour. Political advertising should follow ethical standards to ensure that information is communicated honestly and responsibly.
+
+- **Transparency:** Political advertisements should clearly identify the organization, party or person responsible for publishing the advertisement. People should be able to understand who is communicating the message.
+- **Honesty:** Advertisements should contain accurate information. Political organizations should avoid false statements, misleading claims and manipulated content.
+- **Privacy:** Personal information should be collected and used responsibly. Advertisers must respect user consent and protect private information.
+- **Fairness:** Political advertisements should avoid hatred, discrimination and harmful messages against individuals or communities. Different opinions should be treated respectfully.
+- **Accountability:** Political advertisers should follow applicable election rules and social media platform policies. They should take responsibility for the information they publish and correct inaccurate information when necessary.
+
+**PROCEDURE**
+
+1. First, select popular social media platforms such as Facebook, Instagram, YouTube and X.
+2. Open the selected platforms and observe publicly available political advertisements or public awareness campaigns.
+3. Identify the main message communicated through each advertisement.
+4. Observe the images, videos, captions, hashtags and other promotional elements used.
+5. Identify the intended audience and understand why the advertisement may be useful to that group.
+6. Study the positive impacts of political advertising, including wide audience reach, public awareness and public participation.
+7. Identify the negative effects, such as fake news, misinformation, privacy issues and social conflicts.
+8. Examine whether the advertisements clearly identify their sponsors and provide accurate information.
+9. Evaluate the ethical aspects of the advertisements based on transparency, honesty, privacy, fairness and accountability.
+10. Compare the advantages and disadvantages of political advertising on different social media platforms.
+11. Finally, record the findings and prepare the experiment report.
+
+**Observation:**
+
+Social media provides an effective platform for communicating political information to a large audience. It helps increase public awareness and participation. However, fake news, misleading advertisements, privacy risks and harmful messages may create problems. Therefore, political advertising requires truthfulness, transparency and responsible data practices.
+
+**RESULT**
+
+Thus, the positive impacts, negative impacts and ethical implications of political advertising on popular social media platforms were studied and analyzed successfully. The experiment helped understand the importance of responsible communication, accurate information, user privacy and ethical advertising practices.
+
+**VIVA QUESTIONS AND ANSWERS**
+
+1. **What is political advertising?**  
+   Political advertising is the promotion of political messages, policies, candidates or campaigns using different media platforms.
+
+2. **Name two social media platforms used for political advertising.**  
+   Facebook and Instagram.
+
+3. **What is misinformation?**  
+   Misinformation is false or incorrect information shared with others.
+
+4. **What is ethical advertising?**  
+   Ethical advertising means communicating information honestly, fairly and responsibly without misleading or harming people.
+
+---
+
+# EXPERIMENT 03
+# Case Study: Insurance Lead Generation and Conversion
+
+**AIM**
+
+To study how an insurance company generates, manages and converts potential leads into customers using different digital marketing strategies. The experiment also aims to understand the importance of company-provided leads, third-party lead providers, LinkedIn, professional networking and customer relationship management in the insurance industry.
+
+**PROBLEM DESCRIPTION**
+
+Insurance companies provide different types of insurance products to protect people against financial risks. These may include life insurance and other insurance services. To increase their business, insurance companies need to identify people who are interested in purchasing insurance policies.
+
+A lead is a person who shows interest in a particular product or service. Lead generation is the process of attracting and identifying such potential customers. It is an important part of digital marketing because companies need to find suitable customers for their products.
+
+The main challenge faced by insurance companies is finding interested people, understanding their requirements and explaining the available insurance policies. Some people may be interested in insurance but may not have enough knowledge about policy benefits, premium payments or coverage details.
+
+Therefore, insurance companies use different methods to generate leads and maintain communication with potential customers. They may collect enquiries through company websites, social media, professional networking platforms, third-party lead providers and customer referrals.
+
+After collecting leads, companies must manage them properly. Customer information should be recorded, classified and followed up in an organized manner. The company should understand customer requirements and provide suitable information about the available policies.
+
+The final objective is to convert interested leads into policyholders and maintain a long-term relationship with them.
+
+**DIGITAL MARKETING STRATEGY**
+
+**Case Study: Life Insurance Company**
+
+A life insurance company provides financial protection to individuals and their families. The company needs to attract potential customers and explain the benefits of its insurance policies. The case study focuses on how the company generates leads, manages customer enquiries and converts interested people into policyholders.
+
+**1. Lead Generation**
+
+Lead generation is the first stage of the insurance marketing process. It involves finding people who may be interested in purchasing insurance products.
+
+- **Company Leads:** Company leads are potential customer details and enquiries received directly through the insurance company's website, advertisements, customer service departments or other company channels. These leads help the company identify people who have already shown interest in its services.
+- **Third-Party Leads:** Insurance companies may obtain leads through authorized third-party lead providers. These providers collect enquiries from people who are interested in insurance products and share them with companies according to applicable permissions and agreements. The company can contact these potential customers to understand their requirements.
+- **LinkedIn Marketing:** LinkedIn is a professional networking platform that helps insurance professionals connect with working individuals and business professionals. Insurance representatives can share useful information, explain insurance benefits and develop professional relationships. It can also help identify potential customers who may be interested in financial protection.
+- **Social Media Content:** Companies can publish informative posts, videos and advertisements on social media platforms. Such content may explain the importance of life insurance, policy benefits, premium payments and financial protection. Useful content can attract people and encourage them to make enquiries.
+- **Referrals:** Referrals are recommendations made by existing customers to their friends, family members or colleagues. Satisfied customers may voluntarily recommend the company's services to others. Referrals can help build trust and generate new leads.
+
+**2. Lead Management**
+
+Lead management refers to the process of organizing and handling potential customer information after leads have been generated.
+
+The first step is collecting customer details with appropriate permission. The company should understand the customer's requirements, interests and preferred method of communication.
+
+After collecting the information, the leads can be classified based on their interest level and requirements. For example, some people may be ready to purchase a policy, while others may need more information before making a decision.
+
+Customer information can be stored using Customer Relationship Management (CRM) software. CRM helps the company maintain customer records, track enquiries and organize follow-up activities.
+
+Insurance representatives can use the recorded information to understand customer needs and provide relevant policy details. Regular and respectful follow-up helps maintain communication without disturbing customers.
+
+Proper lead management saves time, reduces confusion and helps employees handle customer enquiries efficiently.
+
+**3. Lead Conversion and Customer Relationships**
+
+Lead conversion is the process of turning an interested potential customer into an actual customer. In the insurance industry, this process involves understanding customer needs, explaining suitable policies and helping the customer complete the application.
+
+The insurance representative first communicates with the interested person and understands their financial requirements. The representative then explains the available policy options, benefits, premium payments and other important details.
+
+Customers may have questions about policy coverage, payment methods, eligibility and claim procedures. The company should provide clear explanations so that customers can make informed decisions.
+
+If the customer decides to purchase a policy, the representative helps with the application process and required documentation. Once the application is successfully completed and the policy is issued, the lead becomes a customer.
+
+Customer relationships should not end after the purchase. The company should provide support, answer customer questions and communicate important policy updates. Good customer service helps maintain trust and encourages long-term relationships.
+
+**PROCEDURE**
+
+1. First, select a life insurance company as a case study.
+2. Study the insurance products and services offered by the selected company.
+3. Identify the different sources used by the company to generate potential customer leads.
+4. Examine how company-provided leads and third-party leads help the company find interested customers.
+5. Study the role of LinkedIn and professional networking in connecting with potential customers.
+6. Observe how social media content and advertisements create awareness about insurance policies.
+7. Identify how customer referrals help generate additional enquiries.
+8. Study the methods used to collect, record and classify customer information.
+9. Examine how CRM software helps organize customer details and follow-up activities.
+10. Understand how insurance representatives communicate with potential customers and explain policy benefits.
+11. Study the process of converting interested leads into policyholders through the application and purchase process.
+12. Finally, analyze how customer support helps maintain long-term relationships and prepare the case study report.
+
+**SAMPLE OUTPUT**
+
+**Example Activity**
+
+**1. Lead Generation:** Potential customers are identified through the company website, LinkedIn, social media advertisements and customer referrals.
+
+**2. Lead Management:** Customer contact details and insurance requirements are recorded and organized using CRM software.
+
+**3. Follow-up:** Insurance representatives contact interested customers, explain policy details and answer their questions.
+
+**4. Conversion:** Interested customers select a suitable insurance plan and complete the application and policy purchase process.
+
+**5. Retention:** The company provides customer support, policy updates and assistance to maintain a long-term relationship.
+
+**RESULT**
+
+Thus, the process of generating, managing and converting potential leads into customers in a life insurance company was studied successfully. The experiment helped understand the importance of digital marketing, LinkedIn, referrals, CRM software and customer follow-up in improving lead conversion and maintaining customer relationships.
+
+**VIVA QUESTIONS AND ANSWERS**
+
+1. **What is a lead?**  
+   A lead is a potential customer who shows interest in a product or service.
+
+2. **What is lead generation?**  
+   Lead generation is the process of attracting and identifying potential customers for a product or service.
+
+3. **What is lead conversion?**  
+   Lead conversion is the process of turning an interested potential customer into an actual paying customer.
+
+4. **What is CRM?**  
+   CRM stands for Customer Relationship Management. It is a method or software system used to manage customer information and interactions.
+
+---
+
+# EXPERIMENT 04
+# Keyword Research for a Skincare or Dermatology Clinic
+
+**AIM**
+
+To perform keyword research for a skincare hospital or dermatology clinic website using Google Keyword Planner and analyze the selected keywords based on search volume, competition and relevance. The experiment also aims to understand how keyword research helps improve website content and plan effective online advertising campaigns.
+
+**PROBLEM DESCRIPTION**
+
+In the modern digital world, many people use search engines such as Google to find information about healthcare services and skin treatments. People search online for dermatologists, skincare clinics, acne treatments and other skin-related services before choosing a clinic.
+
+A dermatology clinic needs to make its website visible to people who are searching for its services. If the website does not contain suitable keywords, it may become difficult for potential patients to discover the clinic through search engines.
+
+Keyword research is the process of identifying words and phrases that people enter into search engines. It helps website owners understand what users are searching for and what type of information they expect to find.
+
+For example, a person who has acne problems may search for terms such as "acne treatment", "skin specialist" or "dermatology clinic near me". By understanding these search terms, a clinic can prepare useful website content related to its services.
+
+Google Keyword Planner is a tool available through Google Ads that helps users discover keyword ideas and view estimated average monthly search volumes and advertiser competition.
+
+The main purpose of this experiment is to identify suitable keywords for a skincare or dermatology clinic and understand how these keywords can be used in website content and online advertisements.
+
+**DIGITAL MARKETING STRATEGY**
+
+**Tool: Google Keyword Planner in Google Ads**
+
+Google Keyword Planner is a keyword research tool provided by Google Ads. It helps advertisers discover new keywords and understand the estimated search demand for different terms.
+
+**1. Keyword Research**
+
+Keyword research is the process of finding relevant search terms used by people when looking for products, services or information.
+
+For a dermatology clinic, keywords may include "dermatology clinic", "skin treatment", "acne treatment", "skin specialist" and "skin care hospital".
+
+These keywords help the clinic understand the search interests of potential patients. The selected keywords should be closely related to the actual services provided by the clinic.
+
+For example, if a clinic provides acne treatment, the keyword "acne treatment" may be relevant to its website. Similarly, if it provides general skin consultation, terms related to dermatology consultation may be useful.
+
+**2. Search Volume**
+
+Search volume refers to the estimated number of times a particular keyword is searched during a specific period, usually shown as an average monthly search range in Keyword Planner.
+
+A keyword with higher search volume may indicate that many people are interested in that topic. However, high search volume alone does not mean that a keyword is suitable for every website.
+
+The clinic should select keywords based on both search demand and relevance to its services. A keyword with moderate search volume may be more useful if it closely matches the treatment or service offered by the clinic.
+
+**3. Competition**
+
+Competition in Google Keyword Planner refers to the level of competition among advertisers bidding for a particular keyword in Google Ads.
+
+It is generally classified as low, medium or high. Low competition indicates fewer advertisers are competing for the keyword, while high competition indicates greater advertising competition.
+
+The clinic can compare competition levels to understand the advertising environment and plan its campaigns.
+
+It is important to understand that Google Keyword Planner's competition level refers to advertising competition. It is not a direct measurement of organic SEO keyword difficulty.
+
+**4. Relevance**
+
+Relevance means how closely a keyword matches the services and information provided by the clinic.
+
+For example, a dermatology clinic that provides acne treatment should select keywords related to acne care and skin consultation. Keywords that are unrelated to its services should be avoided.
+
+Relevant keywords help attract visitors who are genuinely interested in the clinic's services. This improves the usefulness of website content and advertising campaigns.
+
+**5. Long-Tail Keywords**
+
+Long-tail keywords are longer and more specific search phrases. They usually describe a particular service, location or customer requirement.
+
+Examples include:
+
+- Best dermatologist for acne treatment in Nagercoil.
+- Skin specialist near me.
+- Affordable skin treatment clinic.
+- Dermatology consultation for acne problems.
+
+These keywords help the clinic target people with specific search requirements. Although some long-tail keywords may have lower search volumes, they can attract visitors who are looking for a particular service.
+
+**6. Implementation**
+
+After identifying suitable keywords, the clinic can use them in different parts of its website and digital marketing activities.
+
+Relevant keywords can be included naturally in website titles, headings, service descriptions and informative articles. They can also be used while preparing Google Ads campaigns.
+
+The content should provide useful and accurate information rather than repeating the same keywords unnecessarily.
+
+By selecting relevant keywords and creating useful content, the clinic can improve its online visibility and help potential patients find the required information.
+
+**PROCEDURE**
+
+1. First, open a web browser and visit ads.google.com.
+2. Sign in to Google Ads using a Google account.
+3. Open the Tools or Planning section and select Keyword Planner. The menu position may differ depending on the interface.
+4. Select the option called "Discover new keywords".
+5. Enter suitable keywords such as "skin treatment", "dermatology clinic", "acne treatment" and "skin specialist".
+6. Set the required location and language according to the target audience of the clinic.
+7. Click the "Get results" option to view the keyword suggestions.
+8. Examine the average monthly search volume shown for each keyword.
+9. Observe the advertiser competition level and compare the keywords.
+10. Identify keywords that are relevant to the services provided by the clinic.
+11. Select suitable long-tail keywords that describe specific treatments or locations.
+12. Record the selected keywords along with their search volume and competition levels.
+13. Finally, analyze the results and understand how the selected keywords can be used in website headings, service descriptions and advertising campaigns.
+
+**RESULT**
+
+Thus, the process of keyword research for a skincare or dermatology clinic website using Google Keyword Planner was studied successfully. Relevant keywords were identified and analyzed based on search volume, advertiser competition and relevance. The experiment helped understand how keyword research supports website content planning and digital advertising.
+
+**VIVA QUESTIONS AND ANSWERS**
+
+1. **What is a keyword?**  
+   A keyword is a word or phrase entered by a user into a search engine to find information.
+
+2. **What is Google Keyword Planner?**  
+   Google Keyword Planner is a Google Ads tool used to discover keywords and view estimated search demand and advertising competition.
+
+3. **What is search volume?**  
+   Search volume refers to how often people search for a particular keyword during a specific period.
+
+4. **What is SEO?**  
+   SEO stands for Search Engine Optimization. It is the process of improving a website to increase its visibility in unpaid search engine results.
+
+---
+
+# EXPERIMENT 05
+# Google Search Indexing and URL Submission
+
+**AIM**
+
+To demonstrate how Google Search Console can be used to submit website URLs for indexing and explain how Google discovers, crawls and indexes web pages. The experiment also aims to understand how website owners can check the indexing status of their published pages and improve their visibility in Google Search.
+
+**PROBLEM DESCRIPTION**
+
+In the modern digital world, websites and blogs are important platforms for sharing information, promoting products and communicating with people. However, creating and publishing a website does not automatically mean that it will immediately appear in Google Search results.
+
+Google needs to discover and process web pages before they can become available in its search index. This process involves three important stages: crawling, indexing and displaying relevant pages in search results.
+
+Crawling is the process through which Google's automated software, called Googlebot, discovers and reads web pages. Indexing is the process of analyzing the information on a page and deciding whether it should be stored in Google's search index.
+
+Sometimes, newly published web pages may take time to appear in search results. Website owners can use Google Search Console to inspect the status of individual URLs and request indexing when the page is eligible.
+
+Google Search Console is a free tool that helps website owners understand how their websites perform in Google Search. It provides information about indexing status, search performance and website-related issues.
+
+In this experiment, a blog post is created using Blogger and its URL is submitted through Google Search Console for inspection. The indexing process and the meaning of different URL inspection statuses are studied.
+
+**DIGITAL MARKETING STRATEGY**
+
+**Tools: Blogger and Google Search Console**
+
+Blogger is a platform used to create and publish blogs. Google Search Console is used to inspect website URLs and monitor their indexing status.
+
+**1. Website Creation**
+
+The first step in improving online visibility is creating a website or blog with useful information. Blogger allows users to create a blog and publish posts without requiring advanced programming knowledge.
+
+A blog can contain articles, images, headings and useful information about a particular topic. The content should be clear, relevant and helpful to readers.
+
+The website should have a suitable title and URL so that visitors can identify its purpose easily.
+
+**2. Discovery**
+
+Discovery is the process through which Google finds new web pages on the internet.
+
+Google can discover pages through links from other websites, internal links and XML sitemaps. When a page is connected to other pages, search engine crawlers may find it more easily.
+
+A sitemap is a file that provides information about important URLs on a website. It helps search engines understand the structure of the website and discover its pages.
+
+However, submitting a sitemap or publishing a link does not guarantee that every page will be discovered or indexed immediately.
+
+**3. Crawling**
+
+Crawling is the process in which Googlebot visits a web page and reads its available content.
+
+Googlebot is an automated software program used by Google to discover and process web pages. During crawling, it may examine the text, links, images and other information available on a page.
+
+If a page is accessible and does not have blocking issues, Google may crawl it. However, crawling does not automatically guarantee indexing.
+
+**4. Indexing**
+
+Indexing is the process of analyzing and storing information about a web page in Google's search index.
+
+After crawling a page, Google evaluates its content and other relevant information to decide whether it should be included in the index.
+
+A page that is indexed may become eligible to appear in relevant Google Search results. However, indexing does not guarantee that the page will appear at the top of search results.
+
+The quality, relevance and usefulness of the content are important factors in search visibility.
+
+**5. Inspection**
+
+Google Search Console provides a feature called URL Inspection. It allows website owners to check the indexing status of a specific URL.
+
+By entering the published page URL, users can see whether the page is indexed, whether Google has discovered it and whether any indexing-related issues are reported.
+
+If a page is not indexed and is eligible for indexing, the website owner may use the Request Indexing option.
+
+This request informs Google that the page is ready to be considered for crawling and indexing. It does not guarantee immediate indexing.
+
+**6. Visibility**
+
+Website visibility refers to how easily people can find a website through search engines.
+
+When a page is successfully indexed, it may appear in Google Search results for relevant searches. Good-quality content, useful information and proper website structure can help improve search visibility.
+
+However, indexing and ranking are different processes. Indexing means that a page is included in Google's index, while ranking determines its position for particular search queries.
+
+**PROCEDURE**
+
+1. First, open a web browser and visit blogger.com.
+2. Sign in using a Google account.
+3. Create a new blog and select a suitable blog title.
+4. Choose an available blog URL and complete the basic blog setup.
+5. Open the blog dashboard and select the option to create a new post.
+6. Enter a suitable title and prepare useful content related to the selected topic.
+7. Add relevant information and images wherever necessary.
+8. Check the content and publish the blog post.
+9. After publishing, copy the complete URL of the blog post.
+10. Open Google Search Console by visiting search.google.com/search-console.
+11. Add the website property and complete the required ownership verification process.
+12. After verification, open the URL Inspection option in Google Search Console.
+13. Paste the published blog post URL into the inspection field.
+14. Wait for Google Search Console to display the current status of the URL.
+15. If the page is not indexed and is eligible, select the Request Indexing option.
+16. Google will receive the request and may crawl the page later.
+17. Check the URL status again after some time to observe whether the page has been indexed.
+18. Finally, record the URL inspection status and prepare the experiment report.
+
+**SAMPLE OUTPUT**
+
+**URL Inspection Status and Meaning / Next Action**
+
+| URL Inspection Status | Meaning / Next Action |
+|---|---|
+| URL is not on Google | The page is not currently indexed. Check for issues and use Request Indexing if eligible. |
+| Indexing requested | Google has received the indexing request. Indexing is not guaranteed. |
+| URL is on Google | The page is included in Google's search index. |
+
+**Example URL:** https://example.blogspot.com/my-post
+
+The above URL is only an example. The actual URL will depend on the blog created during the experiment.
+
+**Technical Note:** The lab manual also demonstrates the Google Web Search Indexing API using Google Cloud and a service account. However, this API is intended for supported JobPosting and livestream BroadcastEvent pages. Ordinary Blogger posts should normally be submitted and inspected using Google Search Console's URL Inspection feature.
+
+**RESULT**
+
+Thus, the process of website URL submission and the methods used by Google to discover, crawl and index web pages were studied successfully. The experiment demonstrated how Blogger can be used to publish a blog post and how Google Search Console helps inspect its URL and request indexing. It also helped understand the difference between crawling, indexing and search ranking.
+
+**VIVA QUESTIONS AND ANSWERS**
+
+1. **What is indexing?**  
+   Indexing is the process of storing and organizing information about a web page in a search engine's index.
+
+2. **What is crawling?**  
+   Crawling is the process in which search engine bots discover and read web pages.
+
+3. **What is Google Search Console?**  
+   Google Search Console is a free tool used by website owners to monitor website performance and check indexing status in Google Search.
+
+4. **What is a sitemap?**  
+   A sitemap is a file that lists important website URLs to help search engines discover website pages.
+
+---
+
+# EXPERIMENT 06
+# Predictive Analytics in Marketing Automation Using Excel
+
+**AIM**
+
+To discuss how predictive analytics influences marketing automation by predicting customer behaviour, personalizing marketing campaigns and improving conversion rates using Microsoft Excel. The experiment also aims to understand how customer data can be analyzed, classified and used to make better marketing decisions.
+
+**PROBLEM DESCRIPTION**
+
+In the modern business environment, companies collect large amounts of customer information through websites, social media platforms, email campaigns and online purchases.
+
+This information helps companies understand customer interests, preferences and purchasing behaviour. However, simply collecting data is not enough. Companies must analyze the collected information to identify useful patterns and make better marketing decisions.
+
+Predictive analytics is a method of using historical data, statistical techniques and machine learning models to estimate future outcomes. It helps businesses understand the possible behaviour of customers based on their previous activities.
+
+For example, a company may analyze the number of times a customer visits its website, clicks on email links and purchases products. These activities can provide useful information about the customer's interest in the company's products.
+
+Marketing automation refers to using software and technology to perform repetitive marketing activities automatically. These activities may include sending welcome emails, following up with interested customers and providing product recommendations.
+
+When predictive analytics is combined with marketing automation, companies can identify interested customers and provide more relevant marketing messages.
+
+Microsoft Excel is a useful tool for organizing and analyzing customer data. It provides different formulas, functions, tables and charts that help users calculate values and understand customer engagement.
+
+In this experiment, Excel is used to analyze sample customer data, calculate engagement scores, classify customers into different interest groups and understand how the results can support marketing activities.
+
+**DIGITAL MARKETING STRATEGY**
+
+**Tool: Microsoft Excel or Spreadsheet Software**
+
+Microsoft Excel is a spreadsheet application used to store, organize, calculate and analyze data. It provides different mathematical and logical functions that help marketers study customer information.
+
+**1. Customer Behaviour Analysis**
+
+Customer behaviour analysis is the process of studying how customers interact with a company's products, services and digital platforms.
+
+Companies may collect information such as website visits, email clicks, product views and previous purchases.
+
+For example, a customer who visits a website frequently and clicks on several promotional emails may show greater interest in the company's products.
+
+By analyzing these activities, marketers can understand customer interests and identify patterns in their behaviour.
+
+Excel can be used to organize this information into rows and columns. Formulas can then be applied to calculate totals, averages and engagement scores.
+
+**2. Customer Segmentation**
+
+Customer segmentation is the process of dividing customers into different groups based on their interests, activities and behaviour.
+
+In this experiment, customers can be classified into three groups: high-interest, medium-interest and low-interest customers.
+
+High-interest customers are those who show more engagement through website visits, email clicks and purchases. Companies may provide them with personalized information and relevant offers.
+
+Medium-interest customers show some interest but may require additional product information before making a purchase. Companies can send educational content and useful product details to these customers.
+
+Low-interest customers show limited engagement. Companies may provide occasional introductory messages to create awareness about their products and services.
+
+Excel's IF function can be used to classify customers based on their calculated engagement scores.
+
+**3. Personalization**
+
+Personalization refers to providing marketing messages and offers according to the interests and requirements of individual customers.
+
+For example, if a customer frequently visits a particular product category, the company may provide information related to those products.
+
+Similarly, customers who have previously purchased a product may receive recommendations for related products or services.
+
+Personalized communication makes marketing messages more relevant and useful to customers. It can improve customer engagement and create better relationships between businesses and their customers.
+
+**4. Marketing Automation**
+
+Marketing automation is the use of software to perform repetitive marketing tasks with minimum manual effort.
+
+Companies can automate welcome emails, follow-up messages, promotional notifications and product recommendations.
+
+For example, when a new customer subscribes to a company's newsletter, an automatic welcome email may be sent. If a customer shows interest in a product, the company may send relevant information or a follow-up message.
+
+Automation helps save time, maintain regular communication and manage a large number of customers.
+
+When customer data is analyzed using predictive methods, marketing automation can be made more relevant by sending suitable messages to different customer groups.
+
+**5. Conversion Optimization**
+
+Conversion optimization refers to improving the percentage of visitors or potential customers who complete a desired action.
+
+A conversion may include purchasing a product, subscribing to a newsletter, filling out an enquiry form or registering for a service.
+
+Predictive analytics helps marketers identify customers who may be more likely to complete these actions.
+
+By understanding customer interests, businesses can focus their marketing efforts on suitable audiences and provide relevant information.
+
+This helps improve campaign effectiveness and supports better marketing decisions.
+
+**Useful Excel Functions**
+
+The following Excel functions can be used to calculate and analyze customer information.
+
+| Formula | Purpose |
+|---|---|
+| `=SUM(B2:B10)` | Calculates the total of numeric values. |
+| `=AVERAGE(B2:B10)` | Calculates the average of numeric values. |
+| `=MAX(B2:B10)` | Finds the highest value. |
+| `=MIN(B2:B10)` | Finds the lowest value. |
+| `=COUNT(B2:B10)` | Counts the number of cells containing numeric values. |
+| `=IF(B2>10,"High","Low")` | Classifies a value based on a specified condition. |
+
+These functions help organize customer information and perform basic calculations. The IF function is particularly useful for classifying customers according to their engagement scores.
+
+**PROCEDURE**
+
+1. First, open Microsoft Excel on the computer.
+2. Create a new workbook and open a blank worksheet.
+3. Enter the customer information into the worksheet using separate columns.
+4. Create columns for customer names, website visits, email clicks and previous purchases.
+5. Enter sample customer details and numerical values in the appropriate cells.
+6. Use Excel formulas such as SUM, AVERAGE, MAX, MIN and COUNT to analyze the numerical information.
+7. Create an additional column called Engagement Score.
+8. Enter a suitable formula to calculate the engagement score based on website visits, email clicks and previous purchases.
+9. For example, use the formula `=B2*2+C2*3+D2*5` to calculate an illustrative engagement score.
+10. Use the IF function to classify customers into high-interest, medium-interest and low-interest groups.
+11. Enter the formula `=IF(E2>=20,"High",IF(E2>=10,"Medium","Low"))` to classify the engagement scores.
+12. Copy the formulas to the remaining customer rows.
+13. Create a Pivot Table to summarize the customer groups and compare their engagement levels.
+14. Draw a suitable chart to display and compare customer engagement.
+15. Analyze the results and identify the different customer interest groups.
+16. Recommend suitable marketing activities for each group based on the calculated scores.
+17. Finally, explain how actual predictive analytics models use historical customer information and previous outcomes to estimate future behaviour.
+
+**SAMPLE OUTPUT**
+
+**Customer Data Analysis**
+
+| Customer | Visits | Clicks | Purchases | Score | Interest |
+|---|---:|---:|---:|---:|---|
+| Arun | 5 | 3 | 1 | 24 | High |
+| Priya | 3 | 2 | 0 | 12 | Medium |
+| Rahul | 1 | 0 | 0 | 2 | Low |
+
+**Score Formula (E2):**
+
+`=B2*2+C2*3+D2*5`
+
+This formula calculates the engagement score by giving different weights to website visits, email clicks and previous purchases.
+
+For example, Arun has 5 website visits, 3 email clicks and 1 previous purchase.
+
+Score = (5 × 2) + (3 × 3) + (1 × 5)
+
+Score = 10 + 9 + 5 = 24
+
+**Interest Classification Formula (F2):**
+
+`=IF(E2>=20,"High",IF(E2>=10,"Medium","Low"))`
+
+This formula classifies customers according to their engagement scores.
+
+**Sample Marketing Action:**
+
+- Arun – Personal follow-up and relevant product information because he has a high engagement score.
+- Priya – Product education and useful information to increase interest.
+- Rahul – Occasional introductory content to create awareness and encourage engagement.
+
+**Interpretation:**
+
+The sample output shows how customer information can be organized and classified using Excel. Arun has a high engagement score, Priya has a medium engagement score and Rahul has a low engagement score.
+
+The company can use these results to plan different marketing activities for different customer groups.
+
+The example uses a simple rule-based engagement score. It is not a trained predictive model. Actual predictive analytics estimates future customer behaviour using models developed from historical data and previous customer outcomes.
+
+**RESULT**
+
+Thus, the role of predictive analytics in marketing automation was studied successfully through Excel-based customer data analysis, scoring and visualization. The experiment helped understand how customer behaviour can be analyzed, how customers can be divided into different interest groups and how personalized marketing activities can improve customer engagement and conversion rates.
+
+**VIVA QUESTIONS AND ANSWERS**
+
+1. **What is predictive analytics?**  
+   Predictive analytics is the process of using historical data, statistical techniques and models to estimate future outcomes.
+
+2. **What is marketing automation?**  
+   Marketing automation is the use of software to perform repetitive marketing activities automatically.
+
+3. **What is conversion rate?**  
+   Conversion rate is the percentage of website visitors or potential customers who complete a desired action.
+
+4. **What is a Pivot Table?**  
+   A Pivot Table is an Excel tool used to summarize, organize and analyze large amounts of data.
