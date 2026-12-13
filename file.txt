@@ -1,279 +1,1126 @@
-1. Caesar Cipher — C
-Aim: To perform encryption and decryption using Caesar Cipher.
+Q1. Write and execute a C program using the if-else statement to check whether a person is eligible to vote based on their age.
+Aim: To check whether a person is eligible to vote using an if-else statement.
+
+Algorithm:
+1. Start.
+2. Read the person's age.
+3. If age is greater than or equal to 18, display "Eligible to vote".
+4. Otherwise, display "Not eligible to vote".
+5. Stop.
+Program:
 #include <stdio.h>
-#include <ctype.h>
-int main() {
-    char s[100];
-    int k;
-    printf("Enter text: ");
-    scanf("%s",s);
-    printf("Enter key: ");
-    scanf("%d",&k);
-    for(int i=0;s[i];i++)
-        s[i]=(s[i]-'A'+k)%26+'A';
-    printf("Encrypted: %s\n",s);
-    for(int i=0;s[i];i++)
-        s[i]=(s[i]-'A'-k+26)%26+'A';
-    printf("Decrypted: %s",s);
+int main()
+{
+    int age;
+    printf("Enter your age: ");
+    scanf("%d", &age);
+    if (age >= 18)
+    {
+        printf("Eligible to vote");
+    }
+    else
+    {
+        printf("Not eligible to vote");
+    }
+    return 0;
 }
-Sample: Input HELLO, Key 3
-Encrypted: KHOOR
-Decrypted: HELLO
+Output:
+Enter your age: 20
+Eligible to vote
 
-2. Playfair Cipher — C++
-Aim: To perform encryption and decryption using Playfair Cipher.
-#include <iostream>
-using namespace std;
+Q2. Write and execute a C program to search for a given element in a sorted one-dimensional array using the binary search technique.
+Aim: To search for an element in a sorted array using binary search.
+Algorithm:
+1. Start.
+2. Read the number of elements.
+3. Read the sorted array elements.
+4. Read the element to search.
+5. Set low = 0 and high = n-1.
+6. Calculate mid = (low + high)/2.
+7. If the middle element equals the search element, display its position.
+8. If the search element is greater, set low = mid + 1.
+9. Otherwise, set high = mid - 1.
+10. Repeat until the element is found or low > high.
+11. Stop.
+Program:
+#include <stdio.h>
+int main()
+{
+    int a[100], n, key;
+    int low, high, mid, i;
+    printf("Enter number of elements: ");
+    scanf("%d", &n);
+    printf("Enter sorted elements: ");
+    for (i = 0; i < n; i++)
+        scanf("%d", &a[i]);
+    printf("Enter element to search: ");
+    scanf("%d", &key);
+    low = 0;
+    high = n - 1;
+    while (low <= high)
+    {
+        mid = (low + high) / 2;
+        if (a[mid] == key)
+        {
+            printf("Element found at position %d", mid + 1);
+            return 0;
+        }
+        else if (a[mid] < key)
+            low = mid + 1;
+        else
+            high = mid - 1;
+    }
+    printf("Element not found");
+    return 0;
+}
+Output:
+Enter number of elements: 5
+Enter sorted elements: 10 20 30 40 50
+Enter element to search: 30
+Element found at position 3
 
-char a[5][5]={{'M','O','N','A','R'},{'C','H','Y','B','D'},
-{'E','F','G','I','K'},{'L','P','Q','S','T'},{'U','V','W','X','Z'}};
-void play(string s,int d) {
-    for(int i=0;i<s.size();i+=2) {
-        int r1,c1,r2,c2;
-        for(int r=0;r<5;r++)
-            for(int c=0;c<5;c++) {
-                if(a[r][c]==s[i]) r1=r,c1=c;
-                if(a[r][c]==s[i+1]) r2=r,c2=c;
+Q3. Write and execute a C program using a for loop to find the factorial of a given number.
+Aim: To find the factorial of a number using a for loop.
+Algorithm:
+1. Start.
+2. Read a number.
+3. Initialize fact = 1.
+4. Repeat from 1 to the given number.
+5. Multiply fact by each number.
+6. Display the factorial.
+7. Stop.
+Program:
+#include <stdio.h>
+int main()
+{
+    int n, i;
+    long long fact = 1;
+    printf("Enter a number: ");
+    scanf("%d", &n);
+    if (n < 0)
+    {
+        printf("Factorial is not defined");
+    }
+    else
+    {
+        for (i = 1; i <= n; i++)
+        {
+            fact = fact * i;
+        }
+        printf("Factorial = %lld", fact);
+    }
+    return 0;
+}
+Output:
+Enter a number: 5
+Factorial = 120
+
+Q4. Write and execute a C program to update an existing element at a specified position in a one-dimensional array and display the modified array.
+Aim: To update an array element at a specified position.
+Algorithm:
+1. Start.
+2. Read the number of elements.
+3. Read the array elements.
+4. Read the position to update.
+5. Read the new element.
+6. Replace the existing element at that position.
+7. Display the modified array.
+8. Stop.
+Program:
+#include <stdio.h>
+int main()
+{
+    int a[100], n, pos, value, i;
+    printf("Enter number of elements: ");
+    scanf("%d", &n);
+    printf("Enter array elements: ");
+    for (i = 0; i < n; i++)
+        scanf("%d", &a[i]);
+    printf("Enter position to update: ");
+    scanf("%d", &pos);
+    if (pos < 1 || pos > n)
+    {
+        printf("Invalid position");
+        return 0;
+    }
+    printf("Enter new value: ");
+    scanf("%d", &value);
+    a[pos - 1] = value;
+    printf("Modified array: ");
+    for (i = 0; i < n; i++)
+        printf("%d ", a[i]);
+    return 0;
+}
+Output:
+Enter number of elements: 5
+Enter array elements: 10 20 30 40 50
+Enter position to update: 3
+Enter new value: 99
+Modified array: 10 20 99 40 50
+
+Q5. Write and execute a C program using a goto statement to check whether a given number is positive, negative, or zero.
+Aim: To identify whether a number is positive, negative, or zero using goto.
+Algorithm:
+1. Start.
+2. Read a number.
+3. If the number is greater than zero, go to the positive label.
+4. If the number is less than zero, go to the negative label.
+5. Otherwise, go to the zero label.
+6. Display the result.
+7. Stop.
+Program:
+#include <stdio.h>
+int main()
+{
+    int n;
+    printf("Enter a number: ");
+    scanf("%d", &n);
+    if (n > 0)
+        goto positive;
+    if (n < 0)
+        goto negative;
+    goto zero;
+positive:
+    printf("Positive number");
+    goto end;
+negative:
+    printf("Negative number");
+    goto end;
+zero:
+    printf("Zero");
+end:
+    return 0;
+}
+Output:
+Enter a number: -5
+Negative number
+
+Q6. Write and execute a C program to search for a given element in a one-dimensional array using the linear search technique.
+Aim: To search for an element using linear search.
+Algorithm:
+1. Start.
+2. Read the number of elements.
+3. Read the array elements.
+4. Read the search element.
+5. Compare the search element with each array element.
+6. If a match is found, display its position.
+7. Otherwise, display "Element not found".
+8. Stop.
+Program:
+#include <stdio.h>
+int main()
+{
+    int a[100], n, key, i, found = 0;
+    printf("Enter number of elements: ");
+    scanf("%d", &n);
+
+    printf("Enter array elements: ");
+    for (i = 0; i < n; i++)
+        scanf("%d", &a[i]);
+    printf("Enter element to search: ");
+    scanf("%d", &key);
+    for (i = 0; i < n; i++)
+    {
+        if (a[i] == key)
+        {
+            printf("Element found at position %d", i + 1);
+            found = 1;
+            break;
+        }
+    }
+    if (found == 0)
+        printf("Element not found");
+    return 0;
+}
+Output:
+Enter number of elements: 5
+Enter array elements: 10 20 30 40 50
+Enter element to search: 40
+Element found at position 4
+
+Q7. Write and execute a menu-driven C program to demonstrate the four types of user-defined functions based on arguments and return values.
+Aim: To demonstrate the four types of user-defined functions in C.
+Algorithm:
+1. Start.
+2. Display a menu with four function types.
+3. Read the user's choice.
+4. Execute the selected function.
+5. Display the result.
+6. Stop.
+Program:
+#include <stdio.h>
+void fun1()
+{
+    printf("Without arguments and without return value\n");
+}
+void fun2(int a)
+{
+    printf("With arguments and without return value: %d\n", a);
+}
+int fun3()
+{
+    return 100;
+}
+int fun4(int a, int b)
+{
+    return a + b;
+}
+int main()
+{
+    int ch, a, b;
+    printf("1. Without arguments and without return value\n");
+    printf("2. With arguments and without return value\n");
+    printf("3. Without arguments and with return value\n");
+    printf("4. With arguments and with return value\n");
+    printf("Enter your choice: ");
+    scanf("%d", &ch);
+    switch(ch)
+    {
+        case 1:
+            fun1();
+            break;
+        case 2:
+            printf("Enter a number: ");
+            scanf("%d", &a);
+            fun2(a);
+            break;
+        case 3:
+            printf("Returned value = %d", fun3());
+            break;
+        case 4:
+            printf("Enter two numbers: ");
+            scanf("%d%d", &a, &b);
+            printf("Sum = %d", fun4(a, b));
+            break;
+        default:
+            printf("Invalid choice");
+    }
+    return 0;
+}
+Output:
+1. Without arguments and without return value
+2. With arguments and without return value
+3. Without arguments and with return value
+4. With arguments and with return value
+Enter your choice: 4
+Enter two numbers: 10 20
+Sum = 30
+
+Q8. Write and execute a C program using a switch-case statement to display the day of the week based on the user's input (1–7).
+Aim: To display the day of the week using switch-case.
+Algorithm:
+1. Start.
+2. Read a number from 1 to 7.
+3. Use switch-case to identify the day.
+4. Display the corresponding day.
+5. If the number is invalid, display an error message.
+6. Stop.
+Program:
+#include <stdio.h>
+int main()
+{
+    int day;
+    printf("Enter a number (1-7): ");
+    scanf("%d", &day);
+    switch(day)
+    {
+        case 1: printf("Monday"); break;
+        case 2: printf("Tuesday"); break;
+        case 3: printf("Wednesday"); break;
+        case 4: printf("Thursday"); break;
+        case 5: printf("Friday"); break;
+        case 6: printf("Saturday"); break;
+        case 7: printf("Sunday"); break;
+
+        default:
+            printf("Invalid day");
+    }
+    return 0;
+}
+Output:
+Enter a number (1-7): 3
+Wednesday
+
+Q9. Write and execute a C program to delete an element from a specified position in a one-dimensional array and display the resulting array.
+Aim: To delete an array element from a specified position.
+Algorithm:
+1. Start.
+2. Read the array size and elements.
+3. Read the position to delete.
+4. Check whether the position is valid.
+5. Shift the elements after that position one step left.
+6. Decrease the array size by one.
+7. Display the resulting array.
+8. Stop.
+Program:
+#include <stdio.h>
+int main()
+{
+    int a[100], n, pos, i;
+    printf("Enter number of elements: ");
+    scanf("%d", &n);
+    printf("Enter array elements: ");
+    for(i = 0; i < n; i++)
+        scanf("%d", &a[i]);
+    printf("Enter position to delete: ");
+    scanf("%d", &pos);
+    if(pos < 1 || pos > n)
+    {
+        printf("Invalid position");
+        return 0;
+    }
+    for(i = pos - 1; i < n - 1; i++)
+        a[i] = a[i + 1];
+    n--;
+    printf("Array after deletion: ");
+    for(i = 0; i < n; i++)
+        printf("%d ", a[i]);
+    return 0;
+}
+
+Output:
+Enter number of elements: 5
+Enter array elements: 10 20 30 40 50
+Enter position to delete: 3
+Array after deletion: 10 20 40 50
+
+Q10. Write and execute a C program using a do-while loop to calculate the sum of the first N natural numbers.
+Aim: To calculate the sum of the first N natural numbers using a do-while loop.
+Algorithm:
+1. Start.
+2. Read N.
+3. Initialize i = 1 and sum = 0.
+4. Add i to sum.
+5. Increment i.
+6. Repeat while i is less than or equal to N.
+7. Display sum.
+8. Stop.
+Program:
+#include <stdio.h>
+int main()
+{
+    int n, i = 1, sum = 0;
+    printf("Enter N: ");
+    scanf("%d", &n);
+    if(n < 1)
+    {
+        printf("Enter a positive number");
+        return 0;
+    }
+    do
+    {
+        sum = sum + i;
+        i++;
+    }
+    while(i <= n);
+    printf("Sum = %d", sum);
+    return 0;
+}
+Output:
+Enter N: 5
+Sum = 15
+
+Q11. Write and execute a C program using a while loop to check whether a given number is an Armstrong number.
+Aim: To check whether a number is an Armstrong number using a while loop.
+Algorithm:
+1. Start.
+2. Read a number.
+3. Count its digits.
+4. Extract each digit.
+5. Raise each digit to the power of the total number of digits.
+6. Add the results.
+7. Compare the sum with the original number.
+8. Display whether it is an Armstrong number.
+9. Stop.
+Program:
+#include <stdio.h>
+int main()
+{
+    int n, original, temp, digit;
+    int count = 0, sum = 0, power, i;
+    printf("Enter a number: ");
+    scanf("%d", &n);
+    if(n < 0)
+    {
+        printf("Not an Armstrong number");
+        return 0;
+    }
+    original = n;
+    temp = n;
+    do
+    {
+        count++;
+        temp = temp / 10;
+    }
+    while(temp != 0);
+    temp = n;
+    while(temp != 0)
+    {
+        digit = temp % 10;
+        power = 1;
+        for(i = 1; i <= count; i++)
+            power = power * digit;
+        sum = sum + power;
+        temp = temp / 10;
+    }
+    if(sum == original)
+        printf("Armstrong number");
+    else
+        printf("Not an Armstrong number");
+    return 0;
+}
+Output:
+Enter a number: 153
+Armstrong number
+
+Q12. Write and execute a C program to perform string operations using standard library functions.
+Question: Find the length of a given string, copy one string into another, compare two strings, and concatenate two strings.
+Aim: To perform string operations using standard library functions.
+Algorithm:
+1. Start.
+2. Read two strings.
+3. Use strlen() to find the length.
+4. Use strcpy() to copy a string.
+5. Use strcmp() to compare strings.
+6. Use strcat() to concatenate strings.
+7. Display the results.
+8. Stop.
+Program:
+#include <stdio.h>
+#include <string.h>
+int main()
+{
+    char str1[100], str2[100];
+    char copy[100];
+    printf("Enter first string: ");
+    scanf("%99s", str1);
+    printf("Enter second string: ");
+    scanf("%99s", str2);
+    printf("Length = %d\n", (int)strlen(str1));
+    strcpy(copy, str1);
+    printf("Copied string = %s\n", copy);
+    if(strcmp(str1, str2) == 0)
+        printf("Strings are equal\n");
+    else
+        printf("Strings are not equal\n");
+    strcat(str1, str2);
+    printf("Concatenated string = %s\n", str1);
+    return 0;
+}
+Output:
+Enter first string: Hello
+Enter second string: World
+Length = 5
+Copied string = Hello
+Strings are not equal
+Concatenated string = HelloWorld
+
+Q13. Write and execute a C program to insert an element at a specified position in a one-dimensional array and display the updated array.
+Aim: To insert an element at a specified position in an array.
+Algorithm:
+1. Start.
+2. Read the array size and elements.
+3. Read the insertion position and new element.
+4. Check whether the position is valid.
+5. Shift elements one position to the right.
+6. Insert the new element.
+7. Increase the array size by one.
+8. Display the updated array.
+9. Stop.
+Program:
+#include <stdio.h>
+int main()
+{
+    int a[100], n, pos, value, i;
+    printf("Enter number of elements: ");
+    scanf("%d", &n);
+    if(n < 1 || n >= 100)
+    {
+        printf("Invalid array size");
+        return 0;
+    }
+    printf("Enter array elements: ");
+    for(i = 0; i < n; i++)
+        scanf("%d", &a[i]);
+    printf("Enter position: ");
+    scanf("%d", &pos);
+    printf("Enter value: ");
+    scanf("%d", &value);
+    if(pos < 1 || pos > n + 1)
+    {
+        printf("Invalid position");
+        return 0;
+    }
+    for(i = n; i >= pos; i--)
+        a[i] = a[i - 1];
+    a[pos - 1] = value;
+    n++;
+    printf("Updated array: ");
+    for(i = 0; i < n; i++)
+        printf("%d ", a[i]);
+    return 0;
+}
+Output:
+Enter number of elements: 4
+Enter array elements: 10 20 30 40
+Enter position: 3
+Enter value: 25
+Updated array: 10 20 25 30 40
+
+Q14. Write and execute a C program using a for loop to find the factorial of a given number.
+Answer: Same as Q3 on page 1. Use the factorial program given above.
+
+Q15. Write an algorithm and flowchart for finding the biggest of two numbers.
+Aim: To find the biggest of two numbers.
+Algorithm:
+1. Start.
+2. Read two numbers A and B.
+3. If A is greater than B, display A as the biggest.
+4. Else if B is greater than A, display B as the biggest.
+5. Otherwise, display both numbers are equal.
+6. Stop.
+Flowchart:
+
+Q16. Write a C program to do arithmetic operations using user-defined functions (with argument with return type and without argument with return type).
+Aim: To perform arithmetic operations using user-defined functions
+Algorithm:
+1. Start.
+2. Define functions for addition, subtraction, multiplication and division.
+3. Read two numbers.
+4. Call the required functions.
+5. Display the results.
+6. Stop.
+Program:
+#include <stdio.h>
+int add(int a, int b)
+{
+    return a + b;
+}
+int sub(int a, int b)
+{
+    return a - b;
+}
+
+int mul(int a, int b)
+{
+    return a * b;
+}
+float divide(int a, int b)
+{
+    return (float)a / b;
+}
+int main()
+{
+    int a, b;
+    printf("Enter two numbers: ");
+    scanf("%d%d", &a, &b);
+    printf("Addition = %d\n", add(a, b));
+    printf("Subtraction = %d\n", sub(a, b));
+    printf("Multiplication = %d\n", mul(a, b));
+    if(b != 0)
+        printf("Division = %.2f\n", divide(a, b));
+    else
+        printf("Division not possible");
+    return 0;
+}
+Output:
+Enter two numbers: 20 10
+Addition = 30
+Subtraction = 10
+Multiplication = 200
+Division = 2.00
+
+Q17. Write an algorithm and flowchart for Celsius to Fahrenheit conversion.
+Aim: To convert temperature from Celsius to Fahrenheit.
+Formula:
+F = (C \times 9/5) + 32
+Algorithm:
+1. Start.
+2. Read temperature in Celsius.
+3. Calculate Fahrenheit using the formula.
+4. Display Fahrenheit.
+5. Stop.
+Flowchart:
+START
+Read Celsius (C)
+F = (C × 9/5) + 32
+Print Fahrenheit (F)
+STOP
+
+Q18. Write a menu-driven program for the following string operations – string length, string comparison, string copy and string concatenation.
+Aim: To perform string operations using a menu-driven program.
+Algorithm:
+1. Start.
+2. Read two strings.
+3. Display the menu.
+4. Read the user's choice.
+5. Perform the selected string operation.
+6. Display the result.
+7. Stop.
+Program:
+#include <stdio.h>
+#include <string.h>
+int main()
+{
+    char a[100], b[100], c[100];
+    int choice;
+    printf("Enter first string: ");
+    scanf("%99s", a);
+    printf("Enter second string: ");
+    scanf("%99s", b);
+    printf("\n1. String Length");
+    printf("\n2. String Comparison");
+    printf("\n3. String Copy");
+    printf("\n4. String Concatenation");
+    printf("\nEnter choice: ");
+    scanf("%d", &choice);
+    switch(choice)
+    {
+        case 1:
+            printf("Length = %d", (int)strlen(a));
+            break;
+        case 2:
+            if(strcmp(a, b) == 0)
+                printf("Strings are equal");
+            else
+                printf("Strings are not equal");
+            break;
+        case 3:
+            strcpy(c, a);
+            printf("Copied string = %s", c);
+            break;
+        case 4:
+            strcpy(c, a);
+            strcat(c, b);
+            printf("Concatenated string = %s", c);
+            break;
+        default:
+            printf("Invalid choice");
+    }
+    return 0;
+}
+Output:
+Enter first string: Hello
+Enter second string: World
+1. String Length
+2. String Comparison
+3. String Copy
+4. String Concatenation
+Enter choice: 4
+Concatenated string = HelloWorld
+
+Q19. Write an algorithm and flowchart for Celsius to Fahrenheit conversion.
+Answer: Same as Q17. Use the same formula, algorithm and flowchart.
+
+Q20. Write a C program for Bubble Sort.
+Aim: To sort array elements in ascending order using Bubble Sort.
+Algorithm:
+1. Start.
+2. Read the number of elements.
+3. Read the array elements.
+4. Compare adjacent elements.
+5. Swap them if they are in the wrong order.
+6. Repeat until the array is sorted.
+7. Display the sorted array.
+8. Stop.
+Program:
+#include <stdio.h>
+int main()
+{
+    int a[100], n, i, j, temp;
+    printf("Enter number of elements: ");
+    scanf("%d", &n);
+    printf("Enter array elements: ");
+    for(i = 0; i < n; i++)
+        scanf("%d", &a[i]);
+    for(i = 0; i < n - 1; i++)
+    {
+        for(j = 0; j < n - i - 1; j++)
+        {
+            if(a[j] > a[j + 1])
+            {
+                temp = a[j];
+                a[j] = a[j + 1];
+                a[j + 1] = temp;
             }
-        if(r1==r2) cout<<a[r1][(c1+d+5)%5]<<a[r2][(c2+d+5)%5];
-        else if(c1==c2) cout<<a[(r1+d+5)%5][c1]<<a[(r2+d+5)%5][c2];
-        else cout<<a[r1][c2]<<a[r2][c1];
+        }
     }
-}
-int main() {
-    string s="HELXLO";
-    cout<<"Encrypted: "; play(s,1);
-    cout<<"\nDecrypted: "; play("CFSUPV",-1);
-}
-Note: This is a fixed-key, fixed-example version. The plaintext must be prepared into pairs, with X used as a filler where needed.
-
-3. Hill Cipher — C++
-Aim: To perform encryption and decryption using Hill Cipher.
-#include <iostream>
-using namespace std;
-int main() {
-    int k[2][2]={{3,3},{2,5}};
-    int inv[2][2]={{15,17},{20,9}};
-    string s="HI";
-    int x=s[0]-'A',y=s[1]-'A';
-
-    cout<<"Encrypted: ";
-    for(int i=0;i<2;i++)
-        cout<<char((k[i][0]*x+k[i][1]*y)%26+'A');
-
-    int a=char((k[0][0]*x+k[0][1]*y)%26);
-    int b=char((k[1][0]*x+k[1][1]*y)%26);
-    cout<<"\nDecrypted: ";
-    cout<<char((inv[0][0]*a+inv[0][1]*b)%26+'A');
-    cout<<char((inv[1][0]*a+inv[1][1]*b)%26+'A');
-}
-4. Vigenere Cipher — C
-Aim: To perform encryption and decryption using Vigenere Cipher.
-#include <stdio.h>
-#include <string.h>
-int main() {
-    char s[]="ATTACK",k[]="KEY",e[100];
-    int n=strlen(s);
-
-    for(int i=0;i<n;i++)
-        e[i]=(s[i]-'A'+k[i%3]-'A')%26+'A';
-    e[n]='\0';
-    printf("Encrypted: %s\n",e);
-
-    for(int i=0;i<n;i++)
-        s[i]=(e[i]-'A'-k[i%3]+26)%26+'A';
-    printf("Decrypted: %s",s);
+    printf("Sorted array: ");
+    for(i = 0; i < n; i++)
+        printf("%d ", a[i]);
+    return 0;
 }
 Output:
-Encrypted: KXRKGI
-Decrypted: ATTACK
+Enter number of elements: 5
+Enter array elements: 50 20 40 10 30
+Sorted array: 10 20 30 40 50
 
-5. Rail Fence Cipher — C
-Aim: To perform encryption and decryption using Rail Fence Cipher.
+Q21. Write an algorithm and flowchart for finding whether the year is a leap year or not.
+Aim: To check whether a given year is a leap year.
+Algorithm:
+1. Start.
+2. Read the year.
+3. If the year is divisible by 400, it is a leap year.
+4. Otherwise, if it is divisible by 100, it is not a leap year.
+5. Otherwise, if it is divisible by 4, it is a leap year.
+6. Otherwise, it is not a leap year.
+7. Stop.
+Flowchart:
+START
+Read year Y
+Y % 400 == 0?
+YES
+Leap year
+NO
+Y % 100 == 0?
+NO
+Y % 4 == 0?
+YES
+Leap year
+NO
+Not leap year
+STOP
+
+Q22. Write a C program for Selection Sort.
+Aim: To sort array elements using Selection Sort.
+Algorithm:
+1. Start.
+2. Read the array elements.
+3. Find the smallest element in the unsorted portion.
+4. Swap it with the first element of the unsorted portion.
+5. Repeat until all elements are sorted.
+6. Display the sorted array.
+7. Stop.
+Program:
 #include <stdio.h>
-#include <string.h>
-int main() {
-    char s[]="HELLOWORLD", a[3][20]={{0}};
-    int n=strlen(s),r=3,row=0,d=1;
-
-    for(int i=0;i<n;i++) {
-        a[row][i]=s[i];
-        if(row==0) d=1;
-        if(row==r-1) d=-1;
-        row+=d;
+int main()
+{
+    int a[100], n, i, j, min, temp;
+    printf("Enter number of elements: ");
+    scanf("%d", &n);
+    printf("Enter array elements: ");
+    for(i = 0; i < n; i++)
+        scanf("%d", &a[i]);
+    for(i = 0; i < n - 1; i++)
+    {
+        min = i;
+        for(j = i + 1; j < n; j++)
+        {
+            if(a[j] < a[min])
+                min = j;
+        }
+        temp = a[i];
+        a[i] = a[min];
+        a[min] = temp;
     }
-
-    char e[100]; int k=0;
-    for(int i=0;i<r;i++)
-        for(int j=0;j<n;j++)
-            if(a[i][j]) e[k++]=a[i][j];
-    e[k]='\0';
-    printf("Encrypted: %s\n",e);
-
-    // Recreate zigzag pattern
-    for(int i=0;i<r;i++)
-        for(int j=0;j<n;j++) a[i][j]=0;
-
-    row=0; d=1;
-    for(int i=0;i<n;i++) {
-        a[row][i]='*';
-        if(row==0) d=1;
-        if(row==r-1) d=-1;
-        row+=d;
-    }
-
-    k=0;
-    for(int i=0;i<r;i++)
-        for(int j=0;j<n;j++)
-            if(a[i][j]=='*') a[i][j]=e[k++];
-
-    printf("Decrypted: ");
-    row=0; d=1;
-    for(int i=0;i<n;i++) {
-        printf("%c",a[row][i]);
-        if(row==0) d=1;
-        if(row==r-1) d=-1;
-        row+=d;
-    }
+    printf("Sorted array: ");
+    for(i = 0; i < n; i++)
+        printf("%d ", a[i]);
+    return 0;
 }
 
-6. Row and Column Transformation — C
-Aim: To perform encryption and decryption using column transposition.
+Output:
+Enter number of elements: 5
+Enter array elements: 64 25 12 22 11
+Sorted array: 11 12 22 25 64
+
+Q23. Write an algorithm and flowchart for finding whether a person is eligible for voting or not.
+Aim: To check voting eligibility based on age.
+Algorithm:
+1. Start.
+2. Read the person's age.
+3. Check whether age is greater than or equal to 18.
+4. If true, display "Eligible for voting".
+5. Otherwise, display "Not eligible for voting".
+6. Stop.
+Flowchart:
+START
+Read Age
+Age ≥ 18?
+YES
+Eligible to vote
+NO
+Not eligible
+STOP
+
+Q24. Write a C program for swapping two numbers using call by reference.
+Aim: To swap two numbers using pointers (call by reference).
+Algorithm:
+1. Start.
+2. Read two numbers.
+3. Pass their addresses to the swap function.
+4. Swap the values using a temporary variable.
+5. Display the swapped numbers.
+6. Stop.
+Program:
 #include <stdio.h>
-int main() {
-    char s[]="HELLOWORLDXX", e[20], d[20];
-    int r=3,c=4,k=0;
-
-    printf("Encrypted: ");
-    for(int j=0;j<c;j++)
-        for(int i=0;i<r;i++)
-            printf("%c",s[i*c+j]),e[k++]=s[i*c+j];
-
-    k=0;
-    for(int j=0;j<c;j++)
-        for(int i=0;i<r;i++)
-            d[i*c+j]=e[k++];
-
-    d[12]='\0';
-    printf("\nDecrypted: %s",d);
+void swap(int *a, int *b)
+{
+    int temp;
+    temp = *a;
+    *a = *b;
+    *b = temp;
 }
-This example uses a 3 × 4 matrix and pads the message with XX. It demonstrates basic column transposition.
-
-7. DES Algorithm — Java
-Aim: To perform encryption and decryption using DES.
-import javax.crypto.*;
-import java.util.*;
-
-class Main {
-    public static void main(String[] args) throws Exception {
-        KeyGenerator kg=KeyGenerator.getInstance("DES");
-        SecretKey key=kg.generateKey();
-
-        Cipher c=Cipher.getInstance("DES");
-        c.init(Cipher.ENCRYPT_MODE,key);
-        byte[] e=c.doFinal("HELLO".getBytes());
-        System.out.println("Encrypted: "+Base64.getEncoder().encodeToString(e));
-
-        c.init(Cipher.DECRYPT_MODE,key);
-        System.out.println("Decrypted: "+new String(c.doFinal(e)));
-    }
-}
-
-8. AES Algorithm — Java
-Aim: To perform encryption and decryption using AES.
-import javax.crypto.*;
-import javax.crypto.spec.*;
-import java.util.*;
-
-class Main {
-    public static void main(String[] args) throws Exception {
-        SecretKeySpec key=new SecretKeySpec("1234567890123456".getBytes(),"AES");
-        Cipher c=Cipher.getInstance("AES");
-
-        c.init(Cipher.ENCRYPT_MODE,key);
-        byte[] e=c.doFinal("HELLO".getBytes());
-        System.out.println("Encrypted: "+Base64.getEncoder().encodeToString(e));
-
-        c.init(Cipher.DECRYPT_MODE,key);
-        System.out.println("Decrypted: "+new String(c.doFinal(e)));
-    }
-}
-9. RSA Algorithm — C
-Aim: To perform encryption and decryption using RSA.
-#include <stdio.h>
-int power(int a,int b,int n) {
-    int r=1;
-    while(b--) r=r*a%n;
-    return r;
-}
-int main() {
-    int p=3,q=11,n=p*q,e=3,d=7,m=4;
-    int c=power(m,e,n);
-    printf("Encrypted: %d\n",c);
-    printf("Decrypted: %d",power(c,d,n));
+int main()
+{
+    int x, y;
+    printf("Enter two numbers: ");
+    scanf("%d%d", &x, &y);
+    printf("Before swapping: x = %d, y = %d\n", x, y);
+    swap(&x, &y);
+    printf("After swapping: x = %d, y = %d", x, y);
+    return 0;
 }
 Output:
-Encrypted: 31
-Decrypted: 4
-10. Diffie-Hellman Key Exchange — C
-Aim: To generate a common secret key using Diffie-Hellman.
+Enter two numbers: 10 20
+Before swapping: x = 10, y = 20
+After swapping: x = 20, y = 10
+
+Q25. Write an algorithm and flowchart for finding the sum of first N numbers.
+Aim: To calculate the sum of the first N natural numbers.
+Algorithm:
+1. Start.
+2. Read N.
+3. Initialize sum = 0 and i = 1.
+4. Add i to sum.
+5. Increment i.
+6. Repeat while i is less than or equal to N.
+7. Display sum.
+8. Stop.
+Flowchart:
+START
+Read N
+sum = 0, i = 1
+Is i ≤ N?
+YES
+sum = sum + i
+i = i + 1
+Repeat the condition
+NO
+Print sum
+STOP
+
+Q26. Write a C program to demonstrate pointer arithmetic operations.
+Aim: To demonstrate pointer arithmetic operations in C.
+Algorithm:
+1. Start.
+2. Declare an integer variable and a pointer.
+3. Assign the variable's address to the pointer.
+4. Display the pointer value.
+5. Perform increment, decrement and addition operations.
+6. Display the results.
+7. Stop.
+Program:
 #include <stdio.h>
-int power(int a,int b,int p) {
-    int r=1;
-    while(b--) r=r*a%p;
-    return r;
-}
-int main() {
-    int p=23,g=5,a=4,b=3;
-    int A=power(g,a,p);
-    int B=power(g,b,p);
-
-    printf("A: %d\nB: %d\n",A,B);
-    printf("Secret A: %d\n",power(B,a,p));
-    printf("Secret B: %d",power(A,b,p));
-}
-Output:
-A: 4
-B: 10
-Secret A: 18
-Secret B: 18
-11. SHA-1 Algorithm — Java
-Hash generation only
-Aim: To generate SHA-1 message digest.
-import java.security.*;
-
-class Main {
-    public static void main(String[] args) throws Exception {
-        MessageDigest md=MessageDigest.getInstance("SHA-1");
-        byte[] b=md.digest("HELLO".getBytes());
-
-        System.out.print("SHA-1: ");
-        for(byte x:b)
-            System.out.printf("%02x",x);
-    }
-}
-Note: SHA-1 is a one-way hashing algorithm. It does not have decryption.
-12. Digital Signature Algorithm (DSA) — Java
-Signing + Verification
-Aim: To generate and verify a digital signature.
-import java.security.*;
-
-class Main {
-    public static void main(String[] args) throws Exception {
-        KeyPairGenerator kg=KeyPairGenerator.getInstance("DSA");
-        kg.initialize(1024);
-        KeyPair kp=kg.generateKeyPair();
-
-        Signature s=Signature.getInstance("SHA1withDSA");
-        s.initSign(kp.getPrivate());
-        s.update("HELLO".getBytes());
-        byte[] sign=s.sign();
-
-        s.initVerify(kp.getPublic());
-        s.update("HELLO".getBytes());
-        System.out.println("Verified: "+s.verify(sign));
-    }
+int main()
+{
+    int a[5] = {10, 20, 30, 40, 50};
+    int *p;
+    p = a;
+    printf("Original value = %d\n", *p);
+    p++;
+    printf("After increment = %d\n", *p);
+    p++;
+    printf("After another increment = %d\n", *p);
+    p--;
+    printf("After decrement = %d\n", *p);
+    printf("Using pointer addition = %d\n", *(p + 2));
+    return 0;
 }
 Output:
-Verified: true
+Original value = 10
+After increment = 20
+After another increment = 30
+After decrement = 20
+Using pointer addition = 40
 
+Page 5 – C Programming Practical Answers
+Q27. Write an algorithm and flowchart for finding whether the given number is odd or even.
+Aim: To check whether a given number is odd or even.
+Algorithm:
+1. Start.
+2. Read a number N.
+3. Check whether N % 2 equals zero.
+4. If true, display "Even number".
+5. Otherwise, display "Odd number".
+6. Stop.
+Flowchart:
+START
+Read N
+N % 2 == 0?
+YES
+Even number
+NO
+Odd number
+STOP
+
+Q28. Write a C program to display the student details using structures.
+Aim: To display student details using structures.
+Algorithm:
+1. Start.
+2. Define a structure named Student.
+3. Declare variables for roll number, name and marks.
+4. Read the student details.
+5. Display the student details.
+6. Stop.
+Program:
+#include <stdio.h>
+struct Student
+{
+    int rollno;
+    char name[50];
+    float marks;
+};
+int main()
+{
+    struct Student s;
+    printf("Enter roll number: ");
+    scanf("%d", &s.rollno);
+    printf("Enter name: ");
+    scanf("%49s", s.name);
+    printf("Enter marks: ");
+    scanf("%f", &s.marks);
+    printf("\nStudent Details\n");
+    printf("Roll Number: %d\n", s.rollno);
+    printf("Name: %s\n", s.name);
+    printf("Marks: %.2f\n", s.marks);
+    return 0;
+}
+Output:
+Enter roll number: 101
+Enter name: Arun
+Enter marks: 85
+Student Details
+Roll Number: 101
+Name: Arun
+Marks: 85.00
+
+Q29. Write an algorithm and flowchart for Celsius to Fahrenheit conversion.
+Aim: To convert Celsius temperature into Fahrenheit.
+Algorithm:
+1. Start.
+2. Read Celsius temperature.
+3. Calculate F = (C × 9/5) + 32.
+4. Display Fahrenheit temperature.
+5. Stop.
+Flowchart:
+START
+Read Celsius
+F = (C × 9/5) + 32
+Display Fahrenheit
+STOP
+
+Q30. Write a C program to demonstrate sequential file access.
+Aim: To demonstrate sequential file access using file handling functions.
+Algorithm:
+1. Start.
+2. Declare a file pointer.
+3. Open a file in write mode.
+4. Write data into the file.
+5. Close the file.
+6. Open the file in read mode.
+7. Read and display the file contents.
+8. Close the file.
+9. Stop.
+Program:
+#include <stdio.h>
+int main()
+{
+    FILE *fp;
+    char text[100];
+    fp = fopen("student.txt", "w");
+    if(fp == NULL)
+    {
+        printf("File cannot be opened");
+        return 1;
+    }
+    fprintf(fp, "Welcome to C Programming");
+    fclose(fp);
+    fp = fopen("student.txt", "r");
+    if(fp == NULL)
+    {
+        printf("File cannot be opened");
+        return 1;
+    }
+    printf("File contents:\n");
+    while(fgets(text, sizeof(text), fp) != NULL)
+    {
+        printf("%s", text);
+    }
+    fclose(fp);
+    return 0;
+}
+Output:
+File contents:
+Welcome to C Programming
+
+Q31. Write an algorithm and flowchart for finding the biggest of two numbers.
+Aim: To find the biggest among two numbers.
+Algorithm:
+1. Start.
+2. Read two numbers A and B.
+3. Compare A and B.
+4. If A is greater, display A.
+5. If B is greater, display B.
+6. Otherwise, display both are equal.
+7. Stop.
+Flowchart: Same as Q15 on page 3.
+
+Q32. Write a C program to demonstrate the nested structures for an employee record.
+Aim: To demonstrate nested structures using employee details.
+Algorithm:
+1. Start.
+2. Define a structure for address.
+3. Define another structure for employee details.
+4. Include the address structure inside the employee structure.
+5. Read employee details.
+6. Read address details.
+7. Display all details.
+8. Stop.
+Program:
+#include <stdio.h>
+struct Address
+{
+    char city[50];
+    int pincode;
+};
+struct Employee
+{
+    int id;
+    char name[50];
+    float salary;
+    struct Address addr;
+};
+int main()
+{
+    struct Employee e;
+    printf("Enter employee ID: ");
+    scanf("%d", &e.id);
+    printf("Enter employee name: ");
+    scanf("%49s", e.name);
+    printf("Enter salary: ");
+    scanf("%f", &e.salary);
+    printf("Enter city: ");
+    scanf("%49s", e.addr.city);
+    printf("Enter pincode: ");
+    scanf("%d", &e.addr.pincode);
+    printf("\nEmployee Details\n");
+    printf("Employee ID: %d\n", e.id);
+    printf("Name: %s\n", e.name);
+    printf("Salary: %.2f\n", e.salary);
+    printf("City: %s\n", e.addr.city);
+    printf("Pincode: %d\n", e.addr.pincode);
+    return 0;
+}
+Output:
+Enter employee ID: 101
+Enter employee name: Ravi
+Enter salary: 25000
+Enter city: Chennai
+Enter pincode: 600001
+Employee Details
+Employee ID: 101
+Name: Ravi
+Salary: 25000.00
+City: Chennai
+Pincode: 600001
